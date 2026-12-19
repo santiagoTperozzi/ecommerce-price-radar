@@ -1,0 +1,15 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datos locales y base de datos SQLite
+data/raw/
+data/*.db
+data/*.sqlite
+
+# Variables secretas (por si más adelante usás claves de API)
+.env
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
